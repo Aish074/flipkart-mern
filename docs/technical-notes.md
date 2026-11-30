@@ -58,13 +58,6 @@ frontend/src/
   components/   Ads/AdSlot.jsx, Admin/Campaigns.jsx
 ```
 
-### Trying it out
-
-1. In the admin panel, add products with a **subcategory** and **tags** (for example a gaming laptop and a gaming mouse).
-2. Create a campaign promoting the mouse to shoppers viewing gaming laptops in a price band.
-3. Open the laptop page: a "Sponsored for you" box appears, with a reason.
-4. Check impressions, clicks and CTR in **Admin > Campaigns**.
-
 ## 2. Stock race-condition fix
 
 **Problem.** Stock was only reduced when an admin marked an order as shipped, using read-then-write, and never checked at order time. Two orders arriving together could both pass the check.
